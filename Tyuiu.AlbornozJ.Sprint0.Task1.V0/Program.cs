@@ -1,5 +1,9 @@
 ﻿// See https://aka.ms/new-console-template for more information
-Console.OutputEncoding = System.Text.Encoding.UTF8;
+
+using System;
+using System.Text;
+
+Console.OutputEncoding = Encoding.UTF8;
 Console.WriteLine("Hello, World!");
 string name = "Хулиан";
 int age = 33;
